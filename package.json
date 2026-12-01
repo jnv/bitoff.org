@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@sindresorhus/slugify": "^3.0.1",
-    "prettier": "3.9.10"
+    "prettier": "3.10.1"
   },
   "allowScripts": {
     "fsevents@2.3.2": true,
